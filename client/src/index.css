@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@import "./styles/theme.css";
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.3s ease, color 0.3s ease;
+}
